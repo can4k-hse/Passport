@@ -1,0 +1,31 @@
+{
+  "name": "passport",
+  "description": "Микросервис авторизации",
+  "author": "aaiakovlev@edu.hse.ru",
+  "main": "./dist/index.js",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "dev": "nodemon",
+    "test": "jest --verbose"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@types/express": "^5.0.5",
+    "express": "^5.1.0",
+    "logger-ts": "1.0.1",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "@types/cookie": "^0.6.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.10.1",
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "ts-jest": "^29.4.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
